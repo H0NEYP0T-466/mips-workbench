@@ -1,26 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
-<title id="title">MIPS Workbench</title><desc id="desc">An assembly listing feeds the 1, 2, 4, 2 state masks of the repository's traffic-light example, visualizing the four timed states.</desc>
-<rect width="1200" height="300" rx="12" fill="#0d2927"/>
-<g stroke="#235553" stroke-width="1.5" fill="none"><path d="M0 30H85L135 80H265M0 260H75L110 225H240M1200 20H1100L1070 50H980M1200 280H1050L1020 245H965"/><circle cx="85" cy="30" r="4"/><circle cx="75" cy="260" r="4"/><circle cx="1100" cy="20" r="4"/></g>
-<text x="601" y="53" text-anchor="middle" font-family="monospace" font-size="44" font-weight="bold" fill="#e3f6e8">MIPS WORKBENCH</text>
-<text x="601" y="83" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#a9d6bb">Assembly labs • registers, branches and state machines</text>
-<g transform="translate(34 107)" font-family="monospace">
-<rect width="370" height="164" rx="8" fill="#071b1a" stroke="#50766b" stroke-width="2"/>
-<text x="16" y="25" font-size="15" fill="#79c3a5">Project.asm</text><path d="M0 35H370" stroke="#36564e"/>
-<g font-size="16" fill="#e1f4e6"><text x="18" y="59">la   $s1, state_masks</text><text x="18" y="83">sll  $t0, $s4, 2</text><text x="18" y="107">addu $t1, $s1, $t0</text><text x="18" y="131">lw   $a0, 0($t1)</text><text x="18" y="155" fill="#f4dc9e">jal  print_lights</text></g>
+<title id="title">MIPS Workbench</title><desc id="desc">A brushed black microchip with copper pins and embedded green, yellow, and red lights recalls the MIPS traffic-light controller project.</desc>
+<defs><linearGradient id="metal" x2="1" y2="1"><stop stop-color="#e7c999"/><stop offset=".5" stop-color="#a47646"/><stop offset="1" stop-color="#f0d3a8"/></linearGradient><linearGradient id="chip" x2="0" y2="1"><stop stop-color="#41494a"/><stop offset="1" stop-color="#121a1c"/></linearGradient><radialGradient id="g"><stop stop-color="#7fffb2" stop-opacity=".75"/><stop offset="1" stop-color="#7fffb2" stop-opacity="0"/></radialGradient></defs>
+<rect width="1200" height="300" rx="18" fill="#182423"/>
+<g stroke="#b08355" stroke-width="2" fill="none" opacity=".48"><path d="M0 42H104L141 79H324M0 254H87L129 214H319M448 0V28H326L279 76M448 300V273H325L279 226M0 91H73L104 122H245M0 209H73L104 178H245M45 0V29L72 57H146M45 300V271L72 243H146"/></g>
+<g transform="translate(243 150) rotate(-15)">
+<rect x="-121" y="-99" width="242" height="198" rx="19" fill="#091212" opacity=".75" transform="translate(12 19)"/>
+<g fill="url(#metal)"><path d="M-110-119H-91V-91H-110ZM-76-119H-57V-91H-76ZM-42-119H-23V-91H-42ZM-8-119H11V-91H-8ZM26-119H45V-91H26ZM60-119H79V-91H60ZM94-119H113V-91H94Z"/><path d="M-110 91H-91V119H-110ZM-76 91H-57V119H-76ZM-42 91H-23V119H-42ZM-8 91H11V119H-8ZM26 91H45V119H26ZM60 91H79V119H60ZM94 91H113V119H94Z"/><path d="M-145-78H-117V-61H-145ZM-145-44H-117V-27H-145ZM-145-10H-117V7H-145ZM-145 24H-117V41H-145ZM-145 58H-117V75H-145Z"/><path d="M117-78H145V-61H117ZM117-44H145V-27H117ZM117-10H145V7H117ZM117 24H145V41H117ZM117 58H145V75H117Z"/></g>
+<rect x="-121" y="-99" width="242" height="198" rx="19" fill="url(#chip)" stroke="#a6a9a2" stroke-width="2.5"/>
+<rect x="-102" y="-80" width="204" height="160" rx="11" fill="#1b2626" stroke="#566867"/>
+<rect x="-71" y="-38" width="142" height="76" rx="15" fill="#0b1113" stroke="#75817a"/>
+<circle cx="-44" cy="0" r="19" fill="#fa8476"/><circle cx="0" cy="0" r="19" fill="#f2c56b"/><circle cx="44" cy="0" r="48" fill="url(#g)"/><circle cx="44" cy="0" r="19" fill="#8effc0"/>
+<circle cx="-95" cy="-74" r="4" fill="#f6d9a8"/><path d="M-57 54H57" stroke="#b1bcb1" stroke-opacity=".65" stroke-width="2"/>
 </g>
-<path d="M404 172H472M461 161L472 172 461 183" fill="none" stroke="#79c3a5" stroke-width="3"/>
-<g transform="translate(483 112)" font-family="monospace" fill="#d6e8dd">
-<text x="2" y="15" font-size="15">state_masks</text><rect x="0" y="27" width="159" height="127" fill="#163c35" stroke="#50766b" rx="8"/>
-<path d="M0 59H159M0 91H159M0 123H159" stroke="#50766b"/>
-<g font-size="18"><text x="14" y="50">0</text><text x="70" y="50">001</text><text x="14" y="82">1</text><text x="70" y="82">010</text><text x="14" y="114">2</text><text x="70" y="114">100</text><text x="14" y="146">3</text><text x="70" y="146">010</text></g>
-</g>
-<g stroke-width="2" fill="none" stroke-linecap="round"><path d="M642 156H678V129H710M642 188H682V161H710M642 220H691V193H710M642 252H700V225H710" stroke="#82bba3"/></g>
-<g transform="translate(722 109)" font-family="sans-serif" text-anchor="middle">
-<text x="221" y="12" font-size="15" fill="#9ccab7">One-way traffic light loop</text>
-<g><rect x="10" y="24" width="68" height="104" rx="12" fill="#061919" stroke="#55756c"/><circle cx="44" cy="43" r="12" fill="#463b38"/><circle cx="44" cy="75" r="12" fill="#474137"/><circle cx="44" cy="108" r="12" fill="#69dfaa"/><text x="44" y="150" fill="#69dfaa" font-size="17">15s</text></g>
-<g><rect x="132" y="24" width="68" height="104" rx="12" fill="#061919" stroke="#55756c"/><circle cx="166" cy="43" r="12" fill="#463b38"/><circle cx="166" cy="75" r="12" fill="#f5cd69"/><circle cx="166" cy="108" r="12" fill="#29483c"/><text x="166" y="150" fill="#f5cd69" font-size="17">5s</text></g>
-<g><rect x="254" y="24" width="68" height="104" rx="12" fill="#061919" stroke="#55756c"/><circle cx="288" cy="43" r="12" fill="#f88978"/><circle cx="288" cy="75" r="12" fill="#474137"/><circle cx="288" cy="108" r="12" fill="#29483c"/><text x="288" y="150" fill="#f88978" font-size="17">15s</text></g>
-<g><rect x="376" y="24" width="68" height="104" rx="12" fill="#061919" stroke="#55756c"/><circle cx="410" cy="43" r="12" fill="#463b38"/><circle cx="410" cy="75" r="12" fill="#f5cd69"/><circle cx="410" cy="108" r="12" fill="#29483c"/><text x="410" y="150" fill="#f5cd69" font-size="17">5s</text></g>
-<path d="M88 76H119L112 69M119 76 112 83M210 76H241L234 69M241 76 234 83M332 76H363L356 69M363 76 356 83" fill="none" stroke="#a5c6b8" stroke-width="2"/>
-</g></svg>
+<text x="487" y="126" font-family="monospace" font-size="76" font-weight="bold" letter-spacing="-5" fill="#e9eedf">MIPS</text>
+<text x="487" y="200" font-family="monospace" font-size="76" font-weight="bold" letter-spacing="-5" fill="#e9eedf">Workbench</text>
+<text x="490" y="242" font-family="sans-serif" font-size="24" fill="#c8bba5">Assembly programming, close to the metal.</text>
+</svg>
