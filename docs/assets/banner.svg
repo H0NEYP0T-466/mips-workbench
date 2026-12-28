@@ -1,18 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
-<title id="title">MIPS Workbench</title><desc id="desc">A brushed black microchip with copper pins and embedded green, yellow, and red lights recalls the MIPS traffic-light controller project.</desc>
-<defs><linearGradient id="metal" x2="1" y2="1"><stop stop-color="#e7c999"/><stop offset=".5" stop-color="#a47646"/><stop offset="1" stop-color="#f0d3a8"/></linearGradient><linearGradient id="chip" x2="0" y2="1"><stop stop-color="#41494a"/><stop offset="1" stop-color="#121a1c"/></linearGradient><radialGradient id="g"><stop stop-color="#7fffb2" stop-opacity=".75"/><stop offset="1" stop-color="#7fffb2" stop-opacity="0"/></radialGradient></defs>
-<rect width="1200" height="300" rx="18" fill="#182423"/>
-<g stroke="#b08355" stroke-width="2" fill="none" opacity=".48"><path d="M0 42H104L141 79H324M0 254H87L129 214H319M448 0V28H326L279 76M448 300V273H325L279 226M0 91H73L104 122H245M0 209H73L104 178H245M45 0V29L72 57H146M45 300V271L72 243H146"/></g>
-<g transform="translate(243 150) rotate(-15)">
-<rect x="-121" y="-99" width="242" height="198" rx="19" fill="#091212" opacity=".75" transform="translate(12 19)"/>
-<g fill="url(#metal)"><path d="M-110-119H-91V-91H-110ZM-76-119H-57V-91H-76ZM-42-119H-23V-91H-42ZM-8-119H11V-91H-8ZM26-119H45V-91H26ZM60-119H79V-91H60ZM94-119H113V-91H94Z"/><path d="M-110 91H-91V119H-110ZM-76 91H-57V119H-76ZM-42 91H-23V119H-42ZM-8 91H11V119H-8ZM26 91H45V119H26ZM60 91H79V119H60ZM94 91H113V119H94Z"/><path d="M-145-78H-117V-61H-145ZM-145-44H-117V-27H-145ZM-145-10H-117V7H-145ZM-145 24H-117V41H-145ZM-145 58H-117V75H-145Z"/><path d="M117-78H145V-61H117ZM117-44H145V-27H117ZM117-10H145V7H117ZM117 24H145V41H117ZM117 58H145V75H117Z"/></g>
-<rect x="-121" y="-99" width="242" height="198" rx="19" fill="url(#chip)" stroke="#a6a9a2" stroke-width="2.5"/>
-<rect x="-102" y="-80" width="204" height="160" rx="11" fill="#1b2626" stroke="#566867"/>
-<rect x="-71" y="-38" width="142" height="76" rx="15" fill="#0b1113" stroke="#75817a"/>
-<circle cx="-44" cy="0" r="19" fill="#fa8476"/><circle cx="0" cy="0" r="19" fill="#f2c56b"/><circle cx="44" cy="0" r="48" fill="url(#g)"/><circle cx="44" cy="0" r="19" fill="#8effc0"/>
-<circle cx="-95" cy="-74" r="4" fill="#f6d9a8"/><path d="M-57 54H57" stroke="#b1bcb1" stroke-opacity=".65" stroke-width="2"/>
-</g>
-<text x="487" y="126" font-family="monospace" font-size="76" font-weight="bold" letter-spacing="-5" fill="#e9eedf">MIPS</text>
-<text x="487" y="200" font-family="monospace" font-size="76" font-weight="bold" letter-spacing="-5" fill="#e9eedf">Workbench</text>
-<text x="490" y="242" font-family="sans-serif" font-size="24" fill="#c8bba5">Assembly programming, close to the metal.</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img">
+<title>MIPS Workbench</title><desc>An add instruction combines the values 5 and 7 in two registers and writes 12 to t0.</desc>
+<path fill="#1f2327" d="M0 0h1200v300H0z"/>
+<g font-family="monospace" fill="#fff">
+<text x="38" y="138" font-size="62" font-weight="bold">MIPS Workbench</text>
+<text x="41" y="206" font-size="35"><tspan fill="#ff9263">add</tspan> $t0, $t1, $t2</text>
+<path fill="none" stroke="#969fa4" stroke-width="5" d="M794 82h90v45M794 218h90v-45M915 150h69"/>
+<path fill="#ff9263" d="M628 49h166v66H628zM628 185h166v66H628z"/>
+<circle cx="884" cy="150" r="39" fill="#fff"/>
+<path fill="#9aebcf" d="M979 117h180v66H979z"/>
+<g fill="#1f2327" font-size="30" text-anchor="middle" font-weight="bold">
+<text x="711" y="93">$t1 = 5</text><text x="711" y="229">$t2 = 7</text>
+<text x="884" y="166" font-size="52">+</text><text x="1069" y="161">$t0 = 12</text>
+</g></g></svg>
